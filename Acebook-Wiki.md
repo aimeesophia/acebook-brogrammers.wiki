@@ -1,4 +1,4 @@
-Welcome to the acebook-brogrammers wiki!
+# Contents
 
 [Team workflow](https://github.com/aimeecraig/acebook-brogrammers/wiki/Workflow)
 
