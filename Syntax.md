@@ -1,6 +1,6 @@
 # Printing
 
-# Console.loging
+# Console.logging
 
 # Flow Control
 
@@ -25,5 +25,5 @@
 # Idioms
 The c# way of doing things
 
-#Debugging
+# Debugging
 
