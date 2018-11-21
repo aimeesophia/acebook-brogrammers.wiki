@@ -286,6 +286,9 @@ class forEach
 ```
 
 # Data Types
+A variable must be declared with the data type because C# is a strongly-typed language.
+
+The data type tells the C# compiler what kind of value a variable can hold. C# includes many in-built data types for different kinds of data, e.g. String, number, float, decimal, etc.
 
 # Variable declaration
 Variables can be implicitly or explicitly typed. 
@@ -382,10 +385,86 @@ dict.Remove(1); // removes the item which has 1 as a key
 
 # Operators
 
+## Addition
+```
+x + y
+```
+
+## Subtraction
+```
+x - y
+```
+
+## Mulitplication
+```
+x * y
+```
+
+## Division
+```
+x / y
+```
+
+## Modulo
+```
+x % y
+```
+
+## Increment 
+```
+x++
+```
+
+## Decrement
+```
+x--
+```
+	
+## Less Than
+```
+x < y
+```
+
+## More Than
+```
+x > y
+```
+
+## Less Than or Equal To
+```
+x <= y
+```
+
+## More Than or Equal To
+```
+x >= y
+```
+
+## Equal To
+```
+x == y
+```
+
+## Not Equal To
+```
+x != y
+```
+
+## AND
+```
+x & y
+```
+
+## OR
+```
+x | y
+```
+
 # Idioms
 The c# way of doing things
 
 # Debugging
+
 
 # Interface
 An interface contains definitions for a group of related functionalities that a class or a struct can implement. By using interfaces, you can, for example, include behavior from multiple sources in a class. That capability is important in C# because the language doesn't support multiple inheritance of classes. In addition, you must use an interface if you want to simulate inheritance for structs, because they can't actually inherit from another struct or class.
