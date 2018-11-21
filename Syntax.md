@@ -13,6 +13,7 @@
 # Functions/Methods
 ## public/private
 ## void
+## static
 
 # Data Types
 
@@ -20,12 +21,11 @@
 
 # Operators
 
-# Namespace/ Classes
+# Namespace/Classes
 
 # Idioms
 The c# way of doing things
 
 # Debugging
 
-#John can edit
 
