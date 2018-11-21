@@ -287,6 +287,11 @@ class forEach
 
 # Data Types
 
+# Variable declaration
+Variables can be implicitly or explicitly typed. 
+
+
+
 # Dictionaries
 Dictionaries are collection of key value pairs and appear to be similar to a Hash in Ruby.
 
@@ -355,8 +360,6 @@ else
 You can remove elements from a dictionary using the `Remove` method, referencing the key, as in the below example:
 ```
 dict.Remove(1); // removes the item which has 1 as a key
-
-# Variable declaration
 
 # Operators
 
