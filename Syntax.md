@@ -1,7 +1,7 @@
 # Printing / Console.logging
 
 WriteLine:
-The WriteLine commands writes whatever is passed in brackets following the command to the console. In the following example, 'Hello World' will be printed to the console.
+The WriteLine command writes whatever is passed in brackets following the command to the console. In the following example, 'Hello World' will be printed to the console.
 ```
 using System;
 
@@ -11,6 +11,7 @@ class MainClass {
  }
 }
 ```
+
 ReadLine:
 The ReadLine command tells a console application to wait for input from the user. When used, the console window will allow you to enter text. Press Enter to close it.
 
@@ -84,6 +85,56 @@ Because public is used in this case, anyone can create instances of this class. 
 
 The remainder of the definition is the class body, where the behaviour and data are defined. Fields, properties, methods, and events on a class are collectively referred to as class members.
 
+# Functions/Methods
+
+## public/private
+'public' or 'private' sets the method access type. A method has to be explicitly defined as public or private when you create the method. 
+
+## void
+The 'void' keyword is used to create a method that does not return a value.
+
+## static
+Static is used to allow the method to be called without initialising a new instance of the class and is passed as a keyword after private or public when creating a method.
+
+## Examples
+
+```
+public void MethodName()
+{
+	// Creates a method and does not return a value
+}
+
+private static void MethodName()
+{
+	// Creates a private method and does not return a value
+}
+
+// 'public' or 'private' sets the method access type
+// 'static' is used to allow the method to be called without initialising a new instance of the class
+
+public static void MethodName()
+{
+	// Creates a public method that can be called without initialising a new instance of the class
+}
+
+// Passing parameters
+public static void WelcomeUser(string Name)
+{
+	Console.WriteLine(“Hello” + Name + “!”);
+}
+
+// When passing parameters, the data type is implicit
+public static void WelcomeNumber(int Number)
+{
+	Console.WriteLine("Hello number" + Number + "!");
+}
+
+// Multiple parameters can be passed using commas
+public static void WelcomeUserNumber(string Name, int Number)
+{
+	Console.WriteLine("Hello" + User + "! Your number is" + Number);
+}
+```
 
 # Flow Control
 
@@ -91,12 +142,7 @@ The remainder of the definition is the class body, where the behaviour and data 
 
 ## Switches/cases
 
-# Loops
-
-# Functions/Methods
-## public/private
-## void
-## static
+## Loops
 
 # Data Types
 
@@ -108,5 +154,8 @@ The remainder of the definition is the class body, where the behaviour and data 
 The c# way of doing things
 
 # Debugging
+
+# Interface
+
 
 
