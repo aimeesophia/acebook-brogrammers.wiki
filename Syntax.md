@@ -132,19 +132,229 @@ public static void WelcomeNumber(int Number)
 // Multiple parameters can be passed using commas
 public static void WelcomeUserNumber(string Name, int Number)
 {
-	Console.WriteLine("Hello" + User + "! Your number is" + Number);
+	Console.WriteLine("Hello" + Name + "! Your number is" + Number);
 }
 ```
 
 # Flow Control
 
 ## If/else statements
+If/else statements work very similarly to how they work in other languages. In the below example, 'Mel is awesome!' will be written to the console, as the condition in the 'if' section has been met (i.e. mel_is_awesome = true):
+``` 
+using System;
+
+class MainClass {
+ public static void Main () {
+   bool mel_is_awesome = true;
+
+   if (mel_is_awesome)
+   {
+       Console.WriteLine("Mel is awesome!");
+   }
+   else
+   {
+       Console.WriteLine("Mel is not awesome...");
+   }
+ }
+}
+```
+If/else statements can be written without the else section, and you use `else if` to add additional clauses.
 
 ## Switches/cases
+Providing the same functionality as an if/else statement, switch cases evaluate an expression and provide different outputs depending on the result. In the below example, 'Mel is the best' would be written to the console. 
+```
+using System;
+public class SwitchCase
+{
+   public static void Main()
+   {
+      string mel = "the best";
+      
+      switch (mel)
+      {
+          case "the best":
+              Console.WriteLine("Mel is the best");
+              break;
+          case "the worst":
+              Console.WriteLine("Mel is the worst");
+              break;
+          default:
+              Console.WriteLine("Mel rules!!");
+              break;
+      }
+   }
+}
+```
+`default` is optional, and would run only if none of the other `case` statements have been met. 
+
+It is important to remember to add `break;` at the end of each `case` in order to end the statement.
 
 ## Loops
 
+### While loop:
+
+```
+using System;
+
+class whileLoopDemo
+{
+   public static void Main()
+   {
+       int x = 1;
+
+       while (x <= 4)
+       {
+           Console.WriteLine("We love Mel");
+
+           x++;
+       }
+   }
+}
+```
+
+### For loop
+
+```
+using System;
+
+class forLoopDemo
+{
+   public static void Main()
+   {
+       for (int x = 1; x <= 4; x++)
+           Console.WriteLine("Mel is the best");
+   }
+}
+```
+
+### Do/while loop
+
+A do/while loop sets the function to be run before it sets the condition to be met. As such, it will always run the code once before checking to see if the condition has been met. In the below example, 'All hail Mel!' will be written to the console once, despite x not being below 20 (as set in the `while` condition):
+
+```
+using System;
+
+class dowhileloopDemo
+{
+   public static void Main()
+   {
+       int x = 21;
+       do
+       {
+           Console.WriteLine("All hail Mel!");
+           Console.WriteLine(x);
+           x++;
+       }
+       while (x < 20);
+   }
+}
+```
+### Nested loops
+
+```
+using System;
+
+class nestedLoops
+{
+   public static void Main()
+   {
+      for(int i = 2; i < 3; i++)
+            for(int j = 1; j < i; j++)
+                Console.WriteLine("THE ALMIGHTY MEL");
+   }
+}
+```
+
+### Foreach loop
+
+```
+using System;
+
+class forEach
+{
+   public static void Main()
+   {
+     string[] arr1 = new string[] { "fabulous", "great", "brilliant" };
+
+     foreach (string adj in arr1)
+     {
+       Console.WriteLine($"Mel is {adj}!");
+     }
+
+   }
+}
+```
+
 # Data Types
+
+# Dictionaries
+Dictionaries are collection of key value pairs and appear to be similar to a Hash in Ruby.
+
+## Initialising empty dictionary:
+
+```
+IDictionary<int, string> dict = new Dictionary<int, string>();
+
+//or
+
+Dictionary<int, string> dict = new Dictionary<int, string>();
+```
+It is recommended to program to the interface rather than to the class. So, use `IDictionary<TKey, TValue>` type variable to initialise a dictionary object.
+
+## Initialise a pre-populated dictionary
+
+```
+IDictionary<int, string> dict = new Dictionary<int, string>()
+  {
+      {1,"One"},
+      {2, "Two"},
+      {3,"Three"}
+  };
+```
+
+## Add element to dictionary
+Use the add method to add to a dictionary once it is declared:
+
+```
+IDictionary<int, string> dict = new Dictionary<int, string>();
+dict.Add(1,"One");
+dict.Add(2,"Two");
+dict.Add(3,"Three");
+```
+
+The following is also valid:
+
+```
+dict.Add(new KeyValuePair<int, string>(1, "One"));
+dict.Add(new KeyValuePair<int, string>(2, "Two"));
+```
+
+## Accessing dictionary elements
+Dictionary elements can be accessed by many ways e.g. foreach, for loop or indexer.
+
+Dictionary can be used like an array to access its individual elements. Specify key (not index) to get a value from a dictionary using indexer like an array:
+
+```
+Console.WriteLine(dict[1]); //returns One
+Console.WriteLine(dict[2]); // returns Two
+```
+
+If you are not sure about the key then use the TryGetValue() method. The TryGetValue() method will return false if it could not found keys instead of throwing an exception.
+
+```
+if(dict.TryGetValue(4, out result))
+{
+    Console.WriteLine(result);
+}
+else
+{
+    Console.WriteLine("Could not find the specified key.");
+}
+
+## Removing dictionary elements
+You can remove elements from a dictionary using the `Remove` method, referencing the key, as in the below example:
+```
+dict.Remove(1); // removes the item which has 1 as a key
 
 # Variable declaration
 
@@ -156,6 +366,12 @@ The c# way of doing things
 # Debugging
 
 # Interface
+An interface contains definitions for a group of related functionalities that a class or a struct can implement. By using interfaces, you can, for example, include behavior from multiple sources in a class. That capability is important in C# because the language doesn't support multiple inheritance of classes. In addition, you must use an interface if you want to simulate inheritance for structs, because they can't actually inherit from another struct or class.
 
-
-
+To define an interface, you use the keyword 'interface' and interface names begin with a capital I, as in the following example:
+```
+interface IEquatable<T>
+{
+    bool Equals(T obj);
+}
+```
