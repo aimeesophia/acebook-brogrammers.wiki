@@ -1,6 +1,4 @@
-# .net framework
-
-# c#
+# C#
 C# is designed to be a simple, modern, general-purpose, object-oriented programming language, borrowing key concepts from several other languages, most notably Java.
 
 C# could theoretically be compiled to machine code, but in real life, it's always used in combination with the .NET framework. Therefore, applications written in C#, requires the .NET framework to be installed on the computer running the application. While the .NET framework makes it possible to use a wide range of languages, C# is sometimes referred to as THE .NET language, perhaps because it was designed together with the framework.
@@ -10,8 +8,22 @@ C# is an Object Oriented language and does not offer global variables or functio
 # Visual Studio Community
 Visual Studio is the professional IDE (Integrated Development Environment) of choice for many .NET developers. It's created by Microsoft, who also makes the .NET framework as well as the C# programming language
 
-# ASP.net
 
+# .Net framework
+The .NET framework is a software development framework from Microsoft. It provides a controlled programming environment where software can be developed, installed and executed on Windows-based operating systems.
+
+# ASP.NET
+ASP.NET is part of the .Net platform and can be written in C#, Visual Basic.Net, JavaScript, or J# (but are most common in C#). .Net is a framework, and ASP.NET is a web application development technology which is built on the .Net framework.
+
+It is essentially a technology that enables computer code to be executed by an Internet server. So when a browser requests an ASP.NET file, the ASP engine reads the file, executes the code in the file, and returns the result to the browser. It also helps you to build web applications with a minimum amount of coding (it provides a lot of the basics for you).
+
+It is a web development platform, providing a programming model, comprehensive software infrastructure and various services for building web applications. It uses HTTP commands and policies to set a browser-to-server bilateral (two-way) communication and cooperation.
+
+It is the successor to Microsoft's Active Server Pages (ASP) technology (also known as Classic ASP).
+
+There are different application frameworks with different models, and allow users to access classes in each framework.
+
+ASP.NET Core merges ASP.NET MVC, ASP.NET Web API, and ASP.NET Web Pages into one application frameworks.
 
 # MVC architecture + pipeline
 
@@ -22,8 +34,25 @@ Visual Studio is the professional IDE (Integrated Development Environment) of ch
 # Interfaces and Mocks
 
 # Runtime
+Runtime describes software/instructions that are executed _while_ a program is running (especially the instructions that you have not explicitly written yourself, but are necessary for code to be executed).
+
+So these are the four generic stages of code from start to finish:
+1. Source code (written by the developer).
+2. Intermediate code (kind of a half-way stage between the source code and the machine code)
+3. Machine code (the code that a computer can actually understand, usually consisting of binary or hexadecimal instructions)
+4. Microcode (the underlying implementation of the machine code instructions, dependant on processors)
+
+Compile time usually refers to the stage between 1. and 2. above (source code and intermediate code)
+Runtime typically refers to the translation of intermediate code to machine code.
+
+These terms are usually used to refer to different types of errors, which happen at different points in the codes' execution. A compile time error is usually a problem such as incorrect syntax or a missing file reference that prevents the program from successfully compiling. A compile time error usually indicates what line of the source code is causing the problem. A runtime error usually refers to bugs that occur while the program is running, such as features that don't work, unexpected program behaviour, or program crashes.
 
 # Middleware Components
 
-# Logger Factory
+Middleware are C# classes that are responsible for handling request and response between the web server and the application responsible for returning HTML. In ASP.NET Core, middleware is the software responsible for serving up CSS, HTML and images.
 
+MvcMiddleware is used in ASP.NET Core to generate HTML and API responses. It typically receives a request, generates a response, and then sends it to the user.
+
+The process of a piece of middleware calling another piece of middleware that calls another piece of middleware is called a pipeline.
+
+The most common use of middleware is for things that need to occur with every request, i.e. logging requests, setting the language.
