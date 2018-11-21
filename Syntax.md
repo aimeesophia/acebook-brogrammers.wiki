@@ -385,77 +385,77 @@ dict.Remove(1); // removes the item which has 1 as a key
 
 # Operators
 
-## Addition
+### Addition
 ```
 x + y
 ```
 
-## Subtraction
+### Subtraction
 ```
 x - y
 ```
 
-## Mulitplication
+### Mulitplication
 ```
 x * y
 ```
 
-## Division
+### Division
 ```
 x / y
 ```
 
-## Modulo
+### Modulo
 ```
 x % y
 ```
 
-## Increment 
+### Increment 
 ```
 x++
 ```
 
-## Decrement
+### Decrement
 ```
 x--
 ```
 	
-## Less Than
+### Less Than
 ```
 x < y
 ```
 
-## More Than
+### More Than
 ```
 x > y
 ```
 
-## Less Than or Equal To
+### Less Than or Equal To
 ```
 x <= y
 ```
 
-## More Than or Equal To
+### More Than or Equal To
 ```
 x >= y
 ```
 
-## Equal To
+### Equal To
 ```
 x == y
 ```
 
-## Not Equal To
+### Not Equal To
 ```
 x != y
 ```
 
-## AND
+### AND
 ```
 x & y
 ```
 
-## OR
+### OR
 ```
 x | y
 ```
