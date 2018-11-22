@@ -6,7 +6,7 @@
 
 [Commit Template](https://github.com/aimeecraig/acebook-brogrammers/wiki/Commit-Template)
 
-[Learning the Language](https://github.com/aimeecraig/acebook-brogrammers/wiki/Syntax)
+[Learning the Language](https://github.com/aimeecraig/acebook-brogrammers/wiki/Learning-the-Language)
 
 [Core Concepts](https://github.com/aimeecraig/acebook-brogrammers/wiki/Core-Concepts)
 
