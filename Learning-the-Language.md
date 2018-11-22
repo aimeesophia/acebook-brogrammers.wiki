@@ -15,3 +15,7 @@
 ## [Variable declaration](https://github.com/aimeecraig/acebook-brogrammers/wiki/Variable-Declaration)
 
 ## [Operators](https://github.com/aimeecraig/acebook-brogrammers/wiki/Operators)
+
+## [Main() Method](https://github.com/aimeecraig/acebook-brogrammers/wiki/Main()-Method)
+
+
