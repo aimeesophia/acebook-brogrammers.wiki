@@ -16,3 +16,24 @@ The ReadLine command tells a console application to wait for input from the user
 ReadLine is like gets in Ruby.
 
 The ReadLine command is useful when printing to the conosle as without it the application would just end and close the window with the output before anyone could see it.
+
+```
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+                Console.WriteLine("Hello, world!");
+                Console.ReadLine();
+        }
+    }
+}
+
+```
