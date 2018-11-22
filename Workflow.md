@@ -1,3 +1,6 @@
+## [Our Stand Ups](https://github.com/aimeecraig/acebook-brogrammers/wiki/Stand-Ups)
+## [Our Retros](https://github.com/aimeecraig/acebook-brogrammers/wiki/Retros)
+
 # Daily schedule
 9:45 - 10am standup
 
