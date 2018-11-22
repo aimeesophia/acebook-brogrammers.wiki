@@ -12,6 +12,8 @@
 
 ## [Debugging](https://github.com/aimeecraig/acebook-brogrammers/wiki/Debugging)
 
+## [Structs](https://github.com/aimeecraig/acebook-brogrammers/wiki/Structs)
+
 ## MVC architecture + pipeline
 
 ## MVC 5
