@@ -1,4 +1,4 @@
-## (C#)[https://github.com/aimeecraig/acebook-brogrammers/wiki/C%23]
+## [C#](https://github.com/aimeecraig/acebook-brogrammers/wiki/C%23)
 
 ## [Visual Studio Community](https://github.com/aimeecraig/acebook-brogrammers/wiki/Visual-Studio)
 
