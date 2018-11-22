@@ -31,7 +31,7 @@ Dictionaries are collection of key value pairs and appear to be similar to a Has
 
 ### Initialising empty dictionary:
 
-```
+```csharp
 IDictionary<int, string> dict = new Dictionary<int, string>();
 
 //or
@@ -42,7 +42,7 @@ It is recommended to program to the interface rather than to the class. So, use 
 
 ### Initialise a pre-populated dictionary
 
-```
+```csharp
 IDictionary<int, string> dict = new Dictionary<int, string>()
   {
       {1,"One"},
@@ -241,7 +241,11 @@ The keys things are to use the new keyword and define the length of the array
 ```csharp
 int[] scores = new int[] { 97, 92, 81, 60 };
 ```
-Note that the length of the array is inferred from the number of expressions between { and }.
+Note that the length of the array is inferred from the number of expressions between { and }. You're NOT able to set the length of array and only partially populate it, e.g.
+```csharp
+int[] scores = new int[10] { 97, 92, 81, 60 };
+```
+The above example will throw an error, as you've set the length to 10 but only added four elements.
 #### declaring multi dimensional arrays
 ```csharp
 int[] a1 = new int[10];
