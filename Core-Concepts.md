@@ -34,7 +34,8 @@ ASP.NET Core merges ASP.NET MVC, ASP.NET Web API, and ASP.NET Web Pages into one
 # Interfaces and Mocks
 Interfaces are similar to classes however they have no functional code, they are merely declarations of expected code for the classes which inherit from them. Essentially they are a method of forcing implementation. Any class that inherits from an interface must declare all members that have been declared in the interface or an error will be thrown during compilation, see example below:
 
-```using System; 
+```
+using System; 
 Public interface IAnimal {
 	//interface members
 	eat()	
@@ -43,7 +44,8 @@ Public interface IAnimal {
 ​
 Public class Pet : IAnimal {
 	//The pet class will have to implement the eat and sleep methods or an error will be thrown
-}```
+}
+```
 
 # Runtime
 Runtime describes software/instructions that are executed _while_ a program is running (especially the instructions that you have not explicitly written yourself, but are necessary for code to be executed).
