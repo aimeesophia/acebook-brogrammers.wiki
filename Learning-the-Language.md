@@ -1,4 +1,4 @@
-## [Printing / Console.logging](https://github.com/aimeecraig/acebook-brogrammers/wiki/Printing-and--Console-Logging)
+## [Printing / Console.logging](https://github.com/aimeecraig/acebook-brogrammers/wiki/Printing-and-Console-Logging)
 
 ## [Using](https://github.com/aimeecraig/acebook-brogrammers/wiki/Using)
 
