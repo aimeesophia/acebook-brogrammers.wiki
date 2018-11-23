@@ -1,6 +1,5 @@
-This is a guide for setting up basic console application projects with unit tests. 
-
 # Unit testing C# with NUnit and .NET Core
+This is a guide for setting up basic console application projects with unit tests. 
 
 ## Prerequisites
 * [.NET Core SDK 2.1 (v. 2.1.400)](https://www.microsoft.com/net/download/thank-you/dotnet-sdk-2.1.500-macos-x64-installer) or later versions.
