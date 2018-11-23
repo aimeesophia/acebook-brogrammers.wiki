@@ -1,3 +1,5 @@
+This is a guide for setting up basic console application projects with unit tests. 
+
 # Unit testing C# with NUnit and .NET Core
 
 ## Prerequisites
