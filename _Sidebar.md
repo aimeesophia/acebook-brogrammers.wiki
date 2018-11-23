@@ -4,7 +4,9 @@
 * [Our Stand Ups](https://github.com/aimeecraig/acebook-brogrammers/wiki/Stand-Ups)
 * [Our Retros](https://github.com/aimeecraig/acebook-brogrammers/wiki/Retros)
 
-### [Commit Template](https://github.com/aimeecraig/acebook-brogrammers/wiki/Commit-Template)
+### [Project Information](https://github.com/aimeecraig/acebook-brogrammers/wiki/Project-Information)
+* [Commit Template](https://github.com/aimeecraig/acebook-brogrammers/wiki/Commit-Template)
+* [Project Setup](https://github.com/aimeecraig/acebook-brogrammers/wiki/Project-Setup)
 
 ### [Learning the Language](https://github.com/aimeecraig/acebook-brogrammers/wiki/Learning-the-Language)
 * [Printing / Console.logging](https://github.com/aimeecraig/acebook-brogrammers/wiki/Printing-and-Console-Logging)
