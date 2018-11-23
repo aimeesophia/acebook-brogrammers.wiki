@@ -4,7 +4,7 @@
 
 [Team Workflow](https://github.com/aimeecraig/acebook-brogrammers/wiki/Workflow)
 
-[Commit Template](https://github.com/aimeecraig/acebook-brogrammers/wiki/Commit-Template)
+[Project Information](https://github.com/aimeecraig/acebook-brogrammers/wiki/Project-Information)
 
 [Learning the Language](https://github.com/aimeecraig/acebook-brogrammers/wiki/Learning-the-Language)
 
