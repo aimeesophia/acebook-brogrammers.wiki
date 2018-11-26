@@ -1,8 +1,7 @@
-[Project Setup](https://github.com/aimeecraig/acebook-brogrammers/wiki/Project-Setup)
+New Project Setup
+* [New ASP.net MVC setup](https://github.com/aimeecraig/acebook-brogrammers/wiki/Project-Setup)
 
-[Project Information](https://github.com/aimeecraig/acebook-brogrammers/wiki/Project-Information)
-
-[Learning the Language](https://github.com/aimeecraig/acebook-brogrammers/wiki/Learning-the-Language)
+[Learning C# Sharp](https://github.com/aimeecraig/acebook-brogrammers/wiki/Learning-the-Language)
 
 [Core Concepts](https://github.com/aimeecraig/acebook-brogrammers/wiki/Core-Concepts)
 
