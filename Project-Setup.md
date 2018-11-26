@@ -3,6 +3,13 @@
 * [.NET Core SDK 2.1 (v. 2.1.400)](https://www.microsoft.com/net/download/thank-you/dotnet-sdk-2.1.500-macos-x64-installer) or later versions.
 
 ## Creating an MVC Project
+new project
+
+
+.NET CORE App > ASPNET Core Web App (MVC)
+
+
+
 1. Open a shell window. 
 2. Create a directory called unit-testing-using-nunit to hold the solution. 
 3. Move into the new directory
