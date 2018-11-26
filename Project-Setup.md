@@ -1,15 +1,13 @@
+# Unit testing C# with NUnit and .NET Core
+This is a guide for setting up basic console application projects with unit tests. 
+
+For MVC Web Applications, you can skip the 'Create the source project' section of this guide. Instead, create a new project directly in Visual Studio, using the .Net Core, App, ASP.NET Core Web App (MVC) template. 
+
 ## Prerequisites
-* [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)
 * [.NET Core SDK 2.1 (v. 2.1.400)](https://www.microsoft.com/net/download/thank-you/dotnet-sdk-2.1.500-macos-x64-installer) or later versions.
+* A text editor or code editor of your choice.
 
-## Creating an MVC Project
-new project
-
-
-.NET CORE App > ASPNET Core Web App (MVC)
-
-
-
+## Creating the source project
 1. Open a shell window. 
 2. Create a directory called unit-testing-using-nunit to hold the solution. 
 3. Move into the new directory
