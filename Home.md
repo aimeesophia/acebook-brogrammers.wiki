@@ -1,8 +1,4 @@
-# Welcome to the acebook-brogrammers wiki!
-
-## Contents
-
-[Team Workflow](https://github.com/aimeecraig/acebook-brogrammers/wiki/Workflow)
+[Project Setup](https://github.com/aimeecraig/acebook-brogrammers/wiki/Project-Setup)
 
 [Project Information](https://github.com/aimeecraig/acebook-brogrammers/wiki/Project-Information)
 
