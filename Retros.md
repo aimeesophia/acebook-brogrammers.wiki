@@ -9,3 +9,9 @@
 
 ## Retro Day 5 (end Sprint 3)
 ![Retro Day 5](https://github.com/aimeecraig/acebook-brogrammers/blob/master/wiki/images/Retro_Day_5.jpg)
+
+## Retro Day 7 (end Sprint 4)
+![Retro Day 7](https://github.com/aimeecraig/acebook-brogrammers/blob/master/wiki/images/Retro_Day_7.jpg)
+
+## Retro Day 8 (mid Sprint 5)
+![Retro Day 8](https://github.com/aimeecraig/acebook-brogrammers/blob/master/wiki/images/Retro_Day_8.jpg)
