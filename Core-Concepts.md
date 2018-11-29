@@ -14,8 +14,4 @@
 
 ## [Structs](https://github.com/aimeecraig/acebook-brogrammers/wiki/Structs)
 
-## MVC architecture + pipeline
-
-## MVC 5
-
-## Request and response cycle
+## [Session Variables](https://github.com/aimeecraig/acebook-brogrammers/wiki/Session-Variables)
