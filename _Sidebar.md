@@ -29,4 +29,5 @@
 * [Middleware Components](https://github.com/aimeecraig/acebook-brogrammers/wiki/Middleware)
 * [Debugging](https://github.com/aimeecraig/acebook-brogrammers/wiki/Debugging)
 * [Structs](https://github.com/aimeecraig/acebook-brogrammers/wiki/Structs)
+* [Session Variables](https://github.com/aimeecraig/acebook-brogrammers/wiki/Session-Variables)
 ### [Good to Know](https://github.com/aimeecraig/acebook-brogrammers/wiki/Good-to-Know)
